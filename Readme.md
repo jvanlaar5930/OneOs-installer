@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows_10%2F11_x64-0f1118?style=flat-square" alt="Platform"/>
   <img src="https://img.shields.io/badge/Claude_CLI-ready-8a6bff?style=flat-square" alt="Claude CLI"/>
-  <img src="https://img.shields.io/badge/Codex_CLI-next_release-10a37f?style=flat-square" alt="Codex CLI"/>
+  <img src="https://img.shields.io/badge/Codex_CLI-ready-10a37f?style=flat-square" alt="Codex CLI"/>
   <img src="https://img.shields.io/badge/local_models-built_in-22c55e?style=flat-square" alt="Local models"/>
   <img src="https://img.shields.io/badge/OpenAI--compatible-API-5b9bff?style=flat-square" alt="OpenAI compatible"/>
 </p>
@@ -60,7 +60,7 @@ You need Windows 10 or 11 (64-bit). To update, run a newer installer. Your apps 
 ## Choosing an AI
 
 - **Claude CLI (recommended).** Sign in with your claude.ai account. You don't need an API key.
-- **Codex CLI (next release).** Sign in with your ChatGPT account (Plus, Pro, Team…) from inside one_OS. You don't need an API key.
+- **Codex CLI.** Sign in with your ChatGPT account (Plus, Pro, Team…) from inside one_OS. You don't need an API key.
 - **Local model.** one_OS downloads a model sized for your machine and runs it offline. You don't need an account.
 - **OpenAI-compatible server.** Use OpenAI, LM Studio, Ollama or another compatible service.
 
